@@ -1,0 +1,18 @@
+# Godot 4+ generated files
+.godot/
+.godot-test-appdata/
+*.import
+
+# Local exports and packaged builds
+build/
+*.zip
+
+# Large generated/vendor binaries (some exceed common Git host limits)
+addons/ziva_agent/bin/
+addons/ziva_agent/bin-deps/
+addons/ziva_agent/zivacode/
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
+~*.TMP
