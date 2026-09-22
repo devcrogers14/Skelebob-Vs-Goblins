@@ -16,3 +16,4 @@ addons/ziva_agent/zivacode/
 .DS_Store
 Thumbs.db
 ~*.TMP
+~*.dll
