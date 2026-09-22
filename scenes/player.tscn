@@ -558,10 +558,9 @@ script = ExtResource("1_ofpvf")
 position = Vector2(-9.536743e-07, -30)
 scale = Vector2(0.099722214, 0.099722214)
 sprite_frames = SubResource("SpriteFrames_81gkq")
-animation = &"crawl"
+animation = &"jump"
 autoplay = "idle"
-frame = 8
-frame_progress = 0.90793043
+frame_progress = 0.64071727
 
 [node name="mainHitbox" type="CollisionShape2D" parent="." unique_id=188275575]
 position = Vector2(0, -23)
