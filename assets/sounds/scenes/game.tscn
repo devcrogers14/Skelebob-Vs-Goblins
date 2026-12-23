@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cex52ktt6nmeu"]
+
+[ext_resource type="PackedScene" uid="uid://cuv4vme4rwno0" path="res://assets/sounds/scenes/level01.tscn" id="1_level"]
+
+[node name="game" unique_id=716348987 instance=ExtResource("1_level")]
+
+[node name="message" parent="gameManager/completion" index="0"]
+anchors_preset = 5
+offset_top = 0.0
+offset_bottom = 23.0
+grow_horizontal = 2

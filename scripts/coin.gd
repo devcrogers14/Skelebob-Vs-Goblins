@@ -1,8 +1,9 @@
 extends Area2D
 
-@onready var game_manager = %GameManager
-@onready var animation_player = $AnimationPlayer
+@onready var gameManager = %gameManager
+@onready var animationPlayer = $animationPlayer
 
-func _on_body_entered(_body):
-	game_manager.add_point()
-	animation_player.play("pickup")
+@warning_ignore("unused_parameter")
+func onBodyEntered(unusedBody):
+	gameManager.addPoint()
+	animationPlayer.play("pickup")

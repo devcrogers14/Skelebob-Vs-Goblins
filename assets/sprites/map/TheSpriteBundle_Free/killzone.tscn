@@ -4,16 +4,16 @@
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_byv1x"]
 
-[node name="Killzone" type="Area2D" unique_id=846448752]
+[node name="killzone" type="Area2D" unique_id=846448752]
 collision_mask = 1
 script = ExtResource("1_bq345")
 
-[node name="Timer" type="Timer" parent="." unique_id=1315991332]
+[node name="timer" type="Timer" parent="." unique_id=1315991332]
 wait_time = 0.6
 one_shot = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=354424148]
+[node name="collisionShape2D" type="CollisionShape2D" parent="." unique_id=354424148]
 shape = SubResource("WorldBoundaryShape2D_byv1x")
 
-[connection signal="body_entered" from="." to="." method="_on_body_entered"]
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="." to="." method="onBodyEntered"]
+[connection signal="timeout" from="timer" to="." method="onTimerTimeout"]

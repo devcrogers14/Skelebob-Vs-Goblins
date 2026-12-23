@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cjxtulw1isief"]
+
+[ext_resource type="Texture2D" uid="uid://c53ym8iqa6g06" path="res://assets/sprites/map/TheSpriteBundle_Free/Hazards_24.png" id="1_1elhe"]
+[ext_resource type="Script" uid="uid://bxbfhc03gjji8" path="res://scripts/killzone.gd" id="2_si31e"]
+
+[node name="spikes" type="Sprite2D" unique_id=1488453343]
+z_index = 1
+texture = ExtResource("1_1elhe")
+region_enabled = true
+region_rect = Rect2(0, 0, 54.898415, 68)
+
+[node name="hitbox" type="Area2D" parent="." unique_id=581042410]
+collision_layer = 0
+script = ExtResource("2_si31e")
+
+[node name="collisionPolygon2D" type="CollisionPolygon2D" parent="hitbox" unique_id=1578459346]
+position = Vector2(1, -4)
+polygon = PackedVector2Array(-27, 14, -26, 14, -15, -29, -1, 15, 12, -29, 26, 16, 26, 37, -28, 38)
+
+[node name="timer" type="Timer" parent="hitbox" unique_id=1455732903]
+wait_time = 0.6
+one_shot = true
+
+[connection signal="body_entered" from="hitbox" to="hitbox" method="onBodyEntered"]
+[connection signal="timeout" from="hitbox/timer" to="hitbox" method="onTimerTimeout"]

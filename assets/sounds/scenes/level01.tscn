@@ -1,0 +1,232 @@
+[gd_scene format=4 uid="uid://cuv4vme4rwno0"]
+
+[ext_resource type="Script" uid="uid://dxuf40asaxghr" path="res://scripts/gameManager.gd" id="1_l4ihi"]
+[ext_resource type="PackedScene" uid="uid://dqnaqj8yb6hwd" path="res://assets/sounds/scenes/player.tscn" id="1_rbmkf"]
+[ext_resource type="FontFile" uid="uid://cuhjqidghnmi2" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_nlliu"]
+[ext_resource type="PackedScene" uid="uid://bgv5v2fxqlswe" path="res://assets/sounds/scenes/platform.tscn" id="3_cmfc3"]
+[ext_resource type="PackedScene" uid="uid://pqp5qaw561fr" path="res://assets/sounds/scenes/coin.tscn" id="4_28cek"]
+[ext_resource type="PackedScene" uid="uid://dtrbka1ef726o" path="res://assets/sprites/map/TheSpriteBundle_Free/killzone.tscn" id="5_x8euu"]
+[ext_resource type="FontFile" uid="uid://jgv88f60q8tg" path="res://assets/fonts/PixelOperator8.ttf" id="7_8cblx"]
+[ext_resource type="TileSet" uid="uid://bt1fehqcd8xc2" path="res://assets/sprites/map/platformer kit/platformTiles.tres" id="12_dinhu"]
+[ext_resource type="PackedScene" uid="uid://bnog1lbf3umc" path="res://assets/sounds/scenes/spikes.tscn" id="12_kvuet"]
+[ext_resource type="PackedScene" uid="uid://cjxtulw1isief" path="res://assets/sounds/scenes/twoSpike.tscn" id="13_2oxhq"]
+[ext_resource type="PackedScene" path="res://assets/sounds/scenes/shieldGoal.tscn" id="13_shield"]
+[ext_resource type="PackedScene" path="res://assets/sounds/scenes/levelHud.tscn" id="16_hud"]
+[ext_resource type="PackedScene" path="res://assets/sounds/scenes/levelBackground.tscn" id="17_background"]
+
+[sub_resource type="Animation" id="Animation_apgth"]
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(385, 65)]
+}
+
+[sub_resource type="Animation" id="Animation_bm7kf"]
+resource_name = "move"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(385, 65), Vector2(540, 63)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xuk5v"]
+_data = {
+&"RESET": SubResource("Animation_apgth"),
+&"move": SubResource("Animation_bm7kf")
+}
+
+[node name="level01" type="Node2D" unique_id=84314386]
+
+[node name="map" type="Node" parent="." unique_id=686842212]
+
+[node name="levelBackground" parent="map" unique_id=1870360346 instance=ExtResource("17_background")]
+
+[node name="grass" type="TileMapLayer" parent="map" unique_id=2114248696]
+z_index = 2
+tile_map_data = PackedByteArray("AAACAAMAAAAFAAMAAAADAAMAAAAGAAMAAAAEAAMAAAAHAAMAAAD//wMAAAAEAAMAAAAAAAMAAAAFAAMAAAABAAMAAAAGAAMAAAAUAAAAAAAEAAMAAAAgAAAAAAAHAAMAAAAAAAIAAAAFAAIAAAABAAIAAAAGAAIAAAACAAIAAAAFAAIAAAADAAIAAAAGAAIAAAAGAAEAAAAFAAIAAAAHAAEAAAAGAAIAAAAIAAEAAAAFAAIAAAAJAAEAAAAGAAIAAAAKAAEAAAAHAAIAAAAgAP//AAAHAAIAAAAeAP//AAAFAAIAAAAeAAAAAAAFAAMAAAAfAP//AAAGAAIAAAAfAAAAAAAGAAMAAAAcAP//AAAFAAIAAAAcAAAAAAAFAAMAAAAdAP//AAAGAAIAAAAdAAAAAAAGAAMAAAAaAP//AAAFAAIAAAAaAAAAAAAFAAMAAAAbAP//AAAGAAIAAAAbAAAAAAAGAAMAAAAYAP//AAAFAAIAAAAYAAAAAAAFAAMAAAAZAP//AAAGAAIAAAAZAAAAAAAGAAMAAAAWAP//AAAFAAIAAAAWAAAAAAAFAAMAAAAXAP//AAAGAAIAAAAXAAAAAAAGAAMAAAAUAP//AAAEAAIAAAAVAP//AAAGAAIAAAAVAAAAAAAGAAMAAAD//wIAAAAEAAIAAAAFAAEAAAAEAAIAAAAHAAIAAAAGAAMAAAAIAAIAAAAFAAMAAAAJAAIAAAAGAAMAAAAKAAIAAAAHAAMAAAAFAAIAAAAEAAMAAAAGAAIAAAAFAAMAAAApAP3/AAAEAAIAAAApAP7/AAAEAAMAAAAqAP3/AAAFAAIAAAAqAP7/AAAFAAMAAAArAP3/AAAGAAIAAAArAP7/AAAGAAMAAAAsAP3/AAAFAAIAAAAsAP7/AAAFAAMAAAAtAP3/AAAGAAIAAAAtAP7/AAAGAAMAAAAuAP3/AAAFAAIAAAAuAP7/AAAFAAMAAAAvAP3/AAAHAAIAAAAvAP7/AAAHAAMAAAA=")
+tile_set = ExtResource("12_dinhu")
+
+[node name="ground" type="TileMapLayer" parent="map" unique_id=1320612375]
+tile_map_data = PackedByteArray("AAD//wMAAAAAAAQAAAAAAAMAAAABAAQAAAABAAMAAAABAAQAAAACAAMAAAABAAQAAAADAAMAAAACAAQAAAAEAAMAAAADAAQAAAAFAAIAAAAAAAQAAAAGAAIAAAABAAQAAAAHAAIAAAABAAQAAAAIAAIAAAABAAQAAAD//wQAAAAAAAUAAAAAAAQAAAACAAUAAAABAAQAAAABAAUAAAACAAQAAAACAAUAAAADAAQAAAABAAYAAAAEAAQAAAADAAUAAAAFAAMAAAAAAAUAAAAGAAMAAAABAAUAAAAFAAQAAAAAAAUAAAAHAAQAAAABAAUAAAAIAAQAAAACAAUAAAAHAAMAAAABAAUAAAAIAAMAAAACAAUAAAAIAAUAAAACAAYAAAAHAAUAAAABAAYAAAAGAAUAAAABAAYAAAAFAAUAAAAAAAYAAAAEAAUAAAADAAYAAAADAAUAAAABAAUAAAAAAAUAAAABAAYAAAD//wUAAAAAAAYAAAABAAUAAAABAAYAAAACAAUAAAACAAYAAAACAAYAAAABAAcAAAADAAYAAAACAAcAAAAEAAYAAAADAAcAAAAGAAYAAAABAAcAAAAHAAYAAAACAAcAAAAIAAYAAAABAAcAAAAJAAYAAAACAAcAAAAJAAUAAAACAAYAAAAJAAMAAAACAAUAAAAKAAMAAAADAAUAAAAKAAQAAAADAAYAAAAJAAQAAAACAAUAAAAFAAYAAAAAAAcAAAAKAAYAAAADAAcAAAAKAAUAAAADAAUAAAABAAYAAAACAAcAAAD//wYAAAAAAAcAAAAAAAYAAAABAAcAAAAJAAIAAAABAAQAAAAKAAIAAAADAAQAAAAUAAAAAAAAAAQAAAAVAAAAAAABAAQAAAAWAAAAAAABAAQAAAAXAAAAAAABAAQAAAAYAAAAAAABAAQAAAAZAAAAAAABAAQAAAAaAAAAAAABAAQAAAAbAAAAAAABAAQAAAAcAAAAAAABAAQAAAAdAAAAAAABAAQAAAAeAAAAAAABAAQAAAAfAAAAAAABAAQAAAAgAAAAAAADAAQAAAAUAAEAAAAAAAUAAAAUAAIAAAAAAAYAAAAUAAMAAAAAAAUAAAAUAAQAAAAAAAYAAAAUAAUAAAAAAAcAAAAVAAEAAAABAAUAAAAWAAEAAAACAAUAAAAVAAIAAAABAAUAAAAWAAIAAAACAAUAAAAXAAIAAAABAAUAAAAYAAIAAAACAAUAAAAXAAEAAAABAAUAAAAYAAEAAAACAAUAAAAZAAEAAAABAAUAAAAaAAEAAAACAAUAAAAZAAIAAAABAAUAAAAaAAIAAAACAAUAAAAbAAEAAAABAAUAAAAcAAEAAAACAAUAAAAdAAEAAAABAAUAAAAeAAEAAAACAAUAAAAfAAEAAAABAAUAAAAgAAEAAAADAAUAAAAfAAIAAAABAAUAAAAgAAIAAAADAAYAAAAdAAIAAAABAAUAAAAeAAIAAAACAAUAAAAbAAIAAAABAAUAAAAcAAIAAAACAAUAAAAZAAMAAAABAAYAAAAaAAMAAAACAAYAAAAbAAMAAAABAAYAAAAcAAMAAAACAAYAAAAVAAMAAAABAAYAAAAWAAMAAAACAAYAAAAXAAMAAAABAAYAAAAYAAMAAAACAAYAAAAdAAMAAAABAAYAAAAeAAMAAAACAAYAAAAfAAMAAAABAAYAAAAgAAMAAAADAAUAAAAVAAQAAAABAAYAAAAWAAQAAAACAAYAAAAXAAQAAAABAAYAAAAYAAQAAAACAAYAAAAZAAQAAAABAAYAAAAaAAQAAAACAAYAAAAbAAQAAAABAAYAAAAcAAQAAAACAAYAAAAdAAQAAAABAAYAAAAeAAQAAAACAAYAAAAfAAQAAAABAAYAAAAgAAQAAAADAAYAAAAVAAUAAAABAAcAAAAWAAUAAAACAAcAAAAXAAUAAAABAAcAAAAYAAUAAAACAAcAAAAZAAUAAAABAAcAAAAaAAUAAAACAAcAAAAbAAUAAAABAAcAAAAcAAUAAAACAAcAAAAdAAUAAAACAAcAAAAeAAUAAAABAAcAAAAfAAUAAAACAAcAAAAgAAUAAAADAAcAAAAGAAQAAAABAAYAAAApAP7/AAAAAAQAAAApAP//AAAAAAUAAAApAAAAAAAAAAYAAAAqAP7/AAABAAQAAAAqAP//AAABAAUAAAAqAAAAAAABAAUAAAArAP7/AAACAAQAAAArAP//AAACAAUAAAArAAAAAAACAAYAAAAsAP7/AAABAAQAAAAsAP//AAABAAUAAAAsAAAAAAABAAYAAAAtAP7/AAACAAQAAAAtAP//AAACAAUAAAAtAAAAAAACAAYAAAAuAP7/AAABAAQAAAAuAP//AAABAAUAAAAuAAAAAAABAAUAAAAvAP7/AAADAAQAAAAvAP//AAADAAUAAAAvAAAAAAADAAUAAAAqAAEAAAABAAUAAAArAAEAAAACAAYAAAAsAAEAAAABAAYAAAAtAAEAAAABAAYAAAAuAAEAAAABAAUAAAAtAAIAAAABAAYAAAAuAAIAAAABAAUAAAArAAIAAAABAAYAAAAsAAIAAAACAAYAAAApAAIAAAAAAAYAAAAqAAIAAAACAAYAAAApAAMAAAAAAAYAAAAqAAMAAAACAAYAAAApAAQAAAAAAAcAAAAqAAQAAAABAAcAAAArAAQAAAABAAcAAAAsAAQAAAABAAcAAAArAAMAAAABAAYAAAAsAAMAAAACAAYAAAAtAAMAAAABAAUAAAAuAAMAAAABAAUAAAAtAAQAAAABAAcAAAAuAAQAAAABAAcAAAAvAAQAAAADAAcAAAAvAAMAAAADAAYAAAAvAAEAAAADAAUAAAAvAAIAAAADAAYAAAApAAEAAAAAAAUAAAA=")
+tile_set = ExtResource("12_dinhu")
+
+[node name="gameManager" type="Node" parent="." unique_id=904486466]
+unique_name_in_owner = true
+script = ExtResource("1_l4ihi")
+nextLevelPath = "res://assets/sounds/scenes/level02.tscn"
+
+[node name="scoreLabel" type="Label" parent="gameManager" unique_id=1447086909]
+offset_left = 513.0
+offset_top = -144.0
+offset_right = 618.0
+offset_bottom = -125.0
+theme_override_colors/font_color = Color(0.0980392, 0.313726, 0.752941, 1)
+theme_override_fonts/font = ExtResource("2_nlliu")
+theme_override_font_sizes/font_size = 8
+text = "
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="completion" type="CanvasLayer" parent="gameManager" unique_id=509747907]
+
+[node name="message" type="Label" parent="gameManager/completion" unique_id=201381776]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -80.0
+offset_top = 12.0
+offset_right = 80.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(1, 0.91, 0.63, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.07, 0.12, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_nlliu")
+theme_override_font_sizes/font_size = 10
+text = "Level complete!"
+horizontal_alignment = 1
+
+[node name="player" parent="." unique_id=2081911498 node_paths=PackedStringArray("grassLayer") instance=ExtResource("1_rbmkf")]
+z_index = 1
+position = Vector2(-5, 92)
+collision_layer = 1
+grassLayer = NodePath("../map/grass")
+
+[node name="camera2D" type="Camera2D" parent="player" unique_id=90439828]
+position = Vector2(1, -1)
+zoom = Vector2(2, 2)
+limit_smoothed = true
+position_smoothing_enabled = true
+
+[node name="killzone" parent="." unique_id=845037172 instance=ExtResource("5_x8euu")]
+position = Vector2(0, 330)
+
+[node name="coins" type="Node" parent="." unique_id=24430822]
+
+[node name="coin" parent="coins" unique_id=198266772 instance=ExtResource("4_28cek")]
+z_index = 1
+position = Vector2(74, 73)
+collision_mask = 1
+
+[node name="coin5" parent="coins" unique_id=480224094 instance=ExtResource("4_28cek")]
+z_index = 1
+position = Vector2(504, 48)
+collision_mask = 1
+
+[node name="coin6" parent="coins" unique_id=290050137 instance=ExtResource("4_28cek")]
+z_index = 1
+position = Vector2(758, -20)
+collision_mask = 1
+
+[node name="coin7" parent="coins" unique_id=2070039172 instance=ExtResource("4_28cek")]
+z_index = 1
+position = Vector2(777, -20)
+collision_mask = 1
+
+[node name="coin8" parent="coins" unique_id=1855065508 instance=ExtResource("4_28cek")]
+z_index = 1
+position = Vector2(796, -20)
+collision_mask = 1
+
+[node name="coinFinalJump1" parent="coins" unique_id=210461559 instance=ExtResource("4_28cek")]
+z_index = 1
+position = Vector2(1141, -57)
+collision_mask = 1
+
+[node name="coinFinalJump2" parent="coins" unique_id=1505633471 instance=ExtResource("4_28cek")]
+z_index = 1
+position = Vector2(1249, -97)
+collision_mask = 1
+
+[node name="coinFinalLanding" parent="coins" unique_id=184646880 instance=ExtResource("4_28cek")]
+z_index = 1
+position = Vector2(1353, -84)
+collision_mask = 1
+
+[node name="platforms" type="Node" parent="." unique_id=359243993]
+
+[node name="platform" parent="platforms" unique_id=1048020294 instance=ExtResource("3_cmfc3")]
+position = Vector2(1141, -30)
+
+[node name="platform3" parent="platforms" unique_id=762776850 instance=ExtResource("3_cmfc3")]
+position = Vector2(1249, -70)
+
+[node name="platform4" parent="platforms" unique_id=1820007628 instance=ExtResource("3_cmfc3")]
+position = Vector2(600, 16)
+
+[node name="platform2" parent="platforms" unique_id=374336528 instance=ExtResource("3_cmfc3")]
+z_index = 1
+position = Vector2(385, 65)
+
+[node name="animationPlayer" type="AnimationPlayer" parent="platforms/platform2" unique_id=2019740026]
+callback_mode_process = 0
+libraries/ = SubResource("AnimationLibrary_xuk5v")
+autoplay = &"move"
+
+[node name="labels" type="Node" parent="." unique_id=1843638751]
+
+[node name="label" type="Label" parent="labels" unique_id=464981454]
+visible = false
+offset_left = -74.0
+offset_top = 162.0
+offset_right = 22.0
+offset_bottom = 180.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("7_8cblx")
+theme_override_font_sizes/font_size = 8
+text = "Space to jump."
+
+[node name="label2" type="Label" parent="labels" unique_id=1955918598]
+offset_left = 459.0
+offset_top = 98.0
+offset_right = 555.0
+offset_bottom = 116.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("7_8cblx")
+theme_override_font_sizes/font_size = 8
+text = "Falling hurts..."
+
+[node name="label3" type="Label" parent="labels" unique_id=528709514]
+visible = false
+offset_left = 704.0
+offset_top = -48.0
+offset_right = 800.0
+offset_bottom = -30.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("7_8cblx")
+theme_override_font_sizes/font_size = 8
+text = "Almost there..."
+
+[node name="spikes" parent="." unique_id=933868153 instance=ExtResource("12_kvuet")]
+position = Vector2(406, 188)
+
+[node name="spikes2" parent="." unique_id=1106835025 instance=ExtResource("12_kvuet")]
+position = Vector2(514, 189)
+
+[node name="shieldGoal" parent="." unique_id=150872054 instance=ExtResource("13_shield")]
+position = Vector2(1440, -87)
+
+[node name="levelHud" parent="." unique_id=387594498 instance=ExtResource("16_hud")]
+
+[node name="spikes3" parent="." unique_id=1488453343 instance=ExtResource("13_2oxhq")]
+position = Vector2(596, 189)
+
+[connection signal="collected" from="shieldGoal" to="gameManager" method="completeLevel"]

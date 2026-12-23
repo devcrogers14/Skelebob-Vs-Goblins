@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://1j8mvusnmwjk" path="res://scripts/levelGoal.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://d3jyyy4ex0u5f" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Vector Parts -  Everything/Shield.png" id="2_shield"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pickup"]
+radius = 18.0
+
+[sub_resource type="Animation" id="Animation_bounce"]
+resource_name = "bounce"
+length = 0.8
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("visual:position:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0),
+"points": PackedFloat32Array(0, 0, 0, 0.12266666, 0, -15.226287, -0.12266666, 0, 0.144, 0, 0, -0.144, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.368, 0.8)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_shield"]
+_data = {
+&"bounce": SubResource("Animation_bounce")
+}
+
+[node name="shieldGoal" type="Area2D"]
+z_index = 3
+collision_layer = 0
+collision_mask = 1
+script = ExtResource("1_script")
+
+[node name="pickupShape" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_pickup")
+
+[node name="visual" type="Node2D" parent="."]
+
+[node name="shield" type="Sprite2D" parent="visual"]
+
+scale = Vector2(0.24, 0.24)
+texture = ExtResource("2_shield")
+
+[node name="animationPlayer" type="AnimationPlayer" parent="."]
+libraries/ = SubResource("AnimationLibrary_shield")
+autoplay = &"bounce"
+
+[connection signal="body_entered" from="." to="." method="onBodyEntered"]

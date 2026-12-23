@@ -1,0 +1,258 @@
+[gd_scene format=3 uid="uid://cq4s2c577g325"]
+
+[ext_resource type="Script" uid="uid://8hcpvjedjeit" path="res://scripts/mainMenu.gd" id="1_menu"]
+[ext_resource type="FontFile" uid="uid://cuhjqidghnmi2" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_font"]
+[ext_resource type="Texture2D" uid="uid://bju4so18h4to7" path="res://assets/sprites/map/Background/parallax_demon_woods_pack/layers/parallax-demon-woods-bg.png" id="3_sky"]
+[ext_resource type="Texture2D" uid="uid://3axxfyn2wmia" path="res://assets/sprites/map/Background/parallax_demon_woods_pack/layers/parallax-demon-woods-mid-trees.png" id="4_trees"]
+[ext_resource type="Texture2D" uid="uid://dbln0p8c3j8ug" path="res://assets/sprites/map/Background/parallax_demon_woods_pack/layers/parallax-demon-woods-close-trees.png" id="5_trees"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_card"]
+content_margin_left = 24.0
+content_margin_top = 22.0
+content_margin_right = 24.0
+content_margin_bottom = 24.0
+bg_color = Color(0.071, 0.109, 0.137, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.29, 0.38, 0.4, 1)
+shadow_color = Color(0.024, 0.036, 0.052, 0.72)
+shadow_size = 5
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_button"]
+bg_color = Color(0.118, 0.19, 0.224, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 3
+border_color = Color(0.267, 0.369, 0.392, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_hover"]
+bg_color = Color(0.18, 0.274, 0.3, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 3
+border_color = Color(0.51, 0.61, 0.58, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_pressed"]
+bg_color = Color(0.08, 0.136, 0.168, 1)
+border_width_left = 2
+border_width_top = 3
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.37, 0.47, 0.49, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_focus"]
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.92, 0.67, 1)
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_start"]
+bg_color = Color(0.92, 0.68, 0.36, 1)
+border_width_top = 2
+border_width_bottom = 4
+border_color = Color(0.74, 0.47, 0.24, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_startHover"]
+bg_color = Color(1, 0.79, 0.47, 1)
+border_width_top = 2
+border_width_bottom = 4
+border_color = Color(0.85, 0.55, 0.27, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_startPressed"]
+bg_color = Color(0.79, 0.53, 0.27, 1)
+border_width_top = 4
+border_width_bottom = 2
+border_color = Color(0.63, 0.37, 0.18, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_slider"]
+content_margin_top = 3.0
+content_margin_bottom = 3.0
+bg_color = Color(0.16, 0.25, 0.28, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_sliderFill"]
+content_margin_top = 3.0
+content_margin_bottom = 3.0
+bg_color = Color(0.81, 0.58, 0.32, 1)
+
+[sub_resource type="Theme" id="Theme_menu"]
+default_font = ExtResource("2_font")
+default_font_size = 16
+Button/colors/font_color = Color(0.95, 0.91, 0.81, 1)
+Button/colors/font_focus_color = Color(1, 0.97, 0.86, 1)
+Button/colors/font_hover_color = Color(1, 0.97, 0.86, 1)
+Button/colors/font_pressed_color = Color(1, 0.97, 0.86, 1)
+Button/styles/focus = SubResource("StyleBox_focus")
+Button/styles/hover = SubResource("StyleBox_hover")
+Button/styles/normal = SubResource("StyleBox_button")
+Button/styles/pressed = SubResource("StyleBox_pressed")
+HSlider/styles/grabber_area = SubResource("StyleBox_sliderFill")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBox_sliderFill")
+HSlider/styles/slider = SubResource("StyleBox_slider")
+
+[node name="mainMenu" type="Control" unique_id=1847606760]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_filter = 1
+theme = SubResource("Theme_menu")
+script = ExtResource("1_menu")
+
+[node name="sky" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+modulate = Color(0.68, 0.55, 0.64, 1)
+texture = ExtResource("3_sky")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="distantTrees" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_trees")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="nearTrees" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+modulate = Color(0.82, 0.85, 0.91, 0.89)
+texture = ExtResource("5_trees")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="card" type="PanelContainer" parent="center"]
+custom_minimum_size = Vector2(292, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBox_card")
+
+[node name="buttonManager" type="VBoxContainer" parent="center/card" unique_id=1431863571]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="title" type="Label" parent="center/card/buttonManager"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.88, 0.64, 1)
+theme_override_font_sizes/font_size = 24
+text = "SKELEBOB"
+horizontal_alignment = 1
+
+[node name="titleSecondLine" type="Label" parent="center/card/buttonManager"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.91, 0.92, 0.81, 1)
+text = "VS GOBLINS"
+horizontal_alignment = 1
+
+[node name="start" type="Button" parent="center/card/buttonManager" unique_id=1902464087]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.138, 0.095, 0.078, 1)
+theme_override_colors/font_focus_color = Color(0.138, 0.095, 0.078, 1)
+theme_override_colors/font_hover_color = Color(0.138, 0.095, 0.078, 1)
+theme_override_colors/font_pressed_color = Color(0.138, 0.095, 0.078, 1)
+theme_override_styles/normal = SubResource("StyleBox_start")
+theme_override_styles/hover = SubResource("StyleBox_startHover")
+theme_override_styles/pressed = SubResource("StyleBox_startPressed")
+text = "Start"
+
+[node name="options" type="Button" parent="center/card/buttonManager" unique_id=231121798]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "Options"
+
+[node name="quit" type="Button" parent="center/card/buttonManager" unique_id=392511125]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "Quit"
+
+[node name="optionsPanel" type="VBoxContainer" parent="center/card"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="optionsTitle" type="Label" parent="center/card/optionsPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.88, 0.64, 1)
+theme_override_font_sizes/font_size = 24
+text = "Options"
+horizontal_alignment = 1
+
+[node name="musicLabel" type="Label" parent="center/card/optionsPanel"]
+layout_mode = 2
+text = "Music"
+
+[node name="musicSlider" type="HSlider" parent="center/card/optionsPanel"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+focus_mode = 2
+mouse_default_cursor_shape = 2
+step = 1.0
+
+[node name="soundLabel" type="Label" parent="center/card/optionsPanel"]
+layout_mode = 2
+text = "Sound effects"
+
+[node name="soundSlider" type="HSlider" parent="center/card/optionsPanel"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+focus_mode = 2
+mouse_default_cursor_shape = 2
+step = 1.0
+
+[node name="back" type="Button" parent="center/card/optionsPanel"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "Back"
+
+[connection signal="pressed" from="center/card/buttonManager/start" to="." method="startGame"]
+[connection signal="pressed" from="center/card/buttonManager/options" to="." method="openOptions"]
+[connection signal="pressed" from="center/card/buttonManager/quit" to="." method="quitGame"]
+[connection signal="pressed" from="center/card/optionsPanel/back" to="." method="closeOptions"]

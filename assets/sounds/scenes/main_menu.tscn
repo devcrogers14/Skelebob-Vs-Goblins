@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://btasfpelcwjh3"]
+
+[node name="mainMenu" type="Node2D" unique_id=1847606760]
+
+[node name="buttonManager" type="Control" parent="." unique_id=1431863571]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Start" type="Button" parent="buttonManager" unique_id=1902464087]
+layout_mode = 0
+offset_left = 1169.0
+offset_top = 569.0
+offset_right = 1961.0
+offset_bottom = 825.0
+text = "Start"
+
+[node name="Options" type="Button" parent="buttonManager" unique_id=231121798]
+layout_mode = 0
+offset_left = 1171.0
+offset_top = 917.0
+offset_right = 1963.0
+offset_bottom = 1173.0
+text = "Options"
+
+[node name="Quit" type="Button" parent="buttonManager" unique_id=392511125]
+layout_mode = 0
+offset_left = 1177.0
+offset_top = 1273.0
+offset_right = 1969.0
+offset_bottom = 1529.0
+text = "Quit"

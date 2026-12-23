@@ -1943,7 +1943,33 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="4" name="Throwing" length="400" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="4" name="Sword Bouncing" length="800" interval="33" looping="true">
+            <gline pos="1" v="1"/>
+            <gline pos="-65"/>
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="368">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                </key>
+                <key id="2" time="800">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="Sword">
+                <key id="0" spin="0" curve_type="cubic" c1="0" c2="1">
+                    <object folder="0" file="6" x="-64.916386" y="-16.942657" angle="89.407359" scale_x="1" scale_y="1"/>
+                </key>
+                <key id="1" time="368" spin="0" curve_type="cubic" c1="0" c2="1">
+                    <object folder="0" file="6" x="-64.916386" y="128.069601" angle="89.407359" scale_x="1" scale_y="1"/>
+                </key>
+                <key id="2" time="800">
+                    <object folder="0" file="6" x="-64.916386" y="-16.942657" angle="89.407359" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="5" name="Throwing" length="400" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <mainline>
@@ -3195,7 +3221,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="5" name="Kicking" length="400" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="6" name="Kicking" length="400" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <mainline>
@@ -3845,7 +3871,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="6" name="Walking" length="800" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="7" name="Walking" length="800" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <mainline>
@@ -4305,7 +4331,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="7" name="Running" length="400" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="8" name="Running" length="400" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <mainline>
@@ -5041,7 +5067,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="8" name="Run Slashing" length="400" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="9" name="Run Slashing" length="400" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <gline pos="379" v="1"/>
@@ -6553,7 +6579,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="9" name="Run Throwing" length="400" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="10" name="Run Throwing" length="400" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <gline pos="379" v="1"/>
@@ -8059,7 +8085,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="10" name="Sliding" length="200" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="11" name="Sliding" length="200" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <mainline>
@@ -8237,7 +8263,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="11" name="Jump Start" length="200" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="12" name="Jump Start" length="200" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <mainline>
@@ -8457,7 +8483,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="12" name="Jump Loop" length="200" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="13" name="Jump Loop" length="200" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <mainline>
@@ -8635,7 +8661,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="13" name="Slashing in The Air" length="400" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="14" name="Slashing in The Air" length="400" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <gline pos="388" v="1"/>
@@ -9717,7 +9743,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="14" name="Throwing in The Air" length="400" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="15" name="Throwing in The Air" length="400" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <gline pos="388" v="1"/>
@@ -10455,7 +10481,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="15" name="Falling Down" length="200" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="16" name="Falling Down" length="200" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <mainline>
@@ -10630,7 +10656,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="16" name="Hurt" length="400" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="17" name="Hurt" length="400" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <gline pos="41" v="1"/>
@@ -11111,7 +11137,7 @@
                 </key>
             </timeline>
         </animation>
-        <animation id="17" name="Dying" length="500" interval="33" l="-475" t="-731" r="424" b="168">
+        <animation id="18" name="Dying" length="500" interval="33" l="-475" t="-731" r="424" b="168">
             <gline pos="1" v="1"/>
             <gline pos="-65"/>
             <gline pos="41" v="1"/>

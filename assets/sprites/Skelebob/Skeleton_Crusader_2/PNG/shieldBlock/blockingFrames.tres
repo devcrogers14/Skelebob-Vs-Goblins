@@ -1,0 +1,155 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://m31uhkvdg18r"]
+
+[ext_resource type="Texture2D" uid="uid://b68tu7rfaxoro" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/shieldBlock/blockingAtlas.png" id="1_atlas"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block0"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 0, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block1"]
+atlas = ExtResource("1_atlas")
+region = Rect2(410, 0, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block2"]
+atlas = ExtResource("1_atlas")
+region = Rect2(820, 0, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block3"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1230, 0, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block4"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 545, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block5"]
+atlas = ExtResource("1_atlas")
+region = Rect2(410, 545, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block6"]
+atlas = ExtResource("1_atlas")
+region = Rect2(820, 545, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block7"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1230, 545, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block8"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 1090, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block9"]
+atlas = ExtResource("1_atlas")
+region = Rect2(410, 1090, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block10"]
+atlas = ExtResource("1_atlas")
+region = Rect2(820, 1090, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block11"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1230, 1090, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block12"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 1635, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block13"]
+atlas = ExtResource("1_atlas")
+region = Rect2(410, 1635, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block14"]
+atlas = ExtResource("1_atlas")
+region = Rect2(820, 1635, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block15"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1230, 1635, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block9")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block10")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block13")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block14")
+}, {
+"duration": 15.0,
+"texture": SubResource("AtlasTexture_block15")
+}],
+"loop": 0,
+"name": &"shieldBlock",
+"speed": 30.0
+}]

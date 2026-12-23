@@ -1,0 +1,440 @@
+[gd_scene format=3 uid="uid://d2w2i5h0lhc6l"]
+
+[ext_resource type="Script" uid="uid://cemowaubtxlr0" path="res://scripts/goblinPatrol.gd" id="1_fxbww"]
+[ext_resource type="Script" uid="uid://bxbfhc03gjji8" path="res://scripts/killzone.gd" id="2_contact"]
+[ext_resource type="Texture2D" uid="uid://dtbxo5uecxonm" path="res://assets/sprites/Goblin/Goblin/PNG/armedGoblinAtlas.png" id="3_armedAtlas"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin36"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(720, 720, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin37"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(900, 720, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin38"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1080, 720, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin39"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1260, 720, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin40"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(0, 900, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin41"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(180, 900, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin42"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(360, 900, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin43"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(540, 900, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin0"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(0, 0, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin1"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(180, 0, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin2"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(360, 0, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin3"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(540, 0, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin4"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(720, 0, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin5"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(900, 0, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin6"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1080, 0, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin7"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1260, 0, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin8"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(0, 180, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin9"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(180, 180, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin10"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(360, 180, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin11"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(540, 180, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin12"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(720, 180, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin13"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(900, 180, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin14"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1080, 180, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin15"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1260, 180, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin16"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(0, 360, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin17"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(180, 360, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin18"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(360, 360, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin19"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(540, 360, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin20"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(720, 360, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin21"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(900, 360, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin22"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1080, 360, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin23"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1260, 360, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin24"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(0, 540, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin25"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(180, 540, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin26"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(360, 540, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin27"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(540, 540, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin28"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(720, 540, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin29"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(900, 540, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin30"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1080, 540, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin31"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(1260, 540, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin32"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(0, 720, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin33"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(180, 720, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin34"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(360, 720, 180, 180)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goblin35"]
+atlas = ExtResource("3_armedAtlas")
+region = Rect2(540, 720, 180, 180)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a8uf2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin36")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin37")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin39")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin40")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin41")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin42")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_goblin43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin42")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin41")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin40")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin39")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin37")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin36")
+}],
+"loop": 0,
+"name": &"blockedRecovery",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin9")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin10")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin13")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin16")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin17")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin18")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin19")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin21")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin22")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin23")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin24")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin25")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin26")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin27")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin28")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin29")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin30")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin31")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin32")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin33")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goblin35")
+}],
+"loop": 0,
+"name": &"slash",
+"speed": 20.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ucer4"]
+radius = 13.0
+height = 42.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_strike"]
+size = Vector2(42, 34)
+
+[node name="weakGoblin" type="CharacterBody2D" unique_id=448468945]
+z_index = 3
+collision_layer = 0
+script = ExtResource("1_fxbww")
+
+[node name="animatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1992498767]
+position = Vector2(0, -30)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_a8uf2")
+animation = &"slash"
+autoplay = "default"
+frame = 11
+frame_progress = 1.0
+
+[node name="bodyHitbox" type="CollisionShape2D" parent="." unique_id=1982643203]
+position = Vector2(0, -23)
+shape = SubResource("CapsuleShape2D_ucer4")
+
+[node name="groundProbe" type="RayCast2D" parent="." unique_id=1491876520]
+position = Vector2(19, -5)
+target_position = Vector2(0, 24)
+
+[node name="attackHitbox" type="Area2D" parent="." unique_id=1794873173]
+position = Vector2(23, -22)
+collision_layer = 0
+monitorable = false
+script = ExtResource("2_contact")
+
+[node name="strikeShape" type="CollisionShape2D" parent="attackHitbox" unique_id=1434278774]
+shape = SubResource("RectangleShape2D_strike")
+
+[node name="timer" type="Timer" parent="attackHitbox" unique_id=1892346136]
+wait_time = 0.6
+one_shot = true
+
+[connection signal="timeout" from="attackHitbox/timer" to="attackHitbox" method="onTimerTimeout"]

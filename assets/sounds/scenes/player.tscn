@@ -1,0 +1,753 @@
+[gd_scene format=3 uid="uid://dqnaqj8yb6hwd"]
+
+[ext_resource type="AudioStream" uid="uid://drpxkcxgfclkw" path="res://assets/sounds/block.wav" id="1_blockSound"]
+[ext_resource type="Script" uid="uid://dhojb01i6t155" path="res://scripts/player.gd" id="1_ofpvf"]
+[ext_resource type="Texture2D" uid="uid://ciqq8j6apkci4" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_000.png" id="2_8f1cb"]
+[ext_resource type="Texture2D" uid="uid://cx75why3tlww5" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_000.png" id="2_60mlk"]
+[ext_resource type="Texture2D" uid="uid://dia5fq6xitlu7" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_000.png" id="2_kg5hq"]
+[ext_resource type="Texture2D" uid="uid://cu4xp7apxeiy1" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Falling Down/0_Skeleton_Crusader_Falling Down_000.png" id="2_u2ulf"]
+[ext_resource type="Texture2D" uid="uid://drr2ibxltju36" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Falling Down/0_Skeleton_Crusader_Falling Down_001.png" id="3_6e8lb"]
+[ext_resource type="Texture2D" uid="uid://clh7t1ni1xx7f" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_001.png" id="3_i4ail"]
+[ext_resource type="Texture2D" uid="uid://dlno01d3jwtyd" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_001.png" id="3_kp0if"]
+[ext_resource type="Texture2D" uid="uid://whbgjispng3r" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_001.png" id="3_vdulj"]
+[ext_resource type="Texture2D" uid="uid://c04r0j5fknn7k" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Falling Down/0_Skeleton_Crusader_Falling Down_002.png" id="4_2gdjj"]
+[ext_resource type="Texture2D" uid="uid://d2fluqfuyasts" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_002.png" id="4_2xkbm"]
+[ext_resource type="Texture2D" uid="uid://cpndknodmvuvk" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_002.png" id="4_a38lo"]
+[ext_resource type="Texture2D" uid="uid://bcpixisxqiykr" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_002.png" id="4_vau08"]
+[ext_resource type="Texture2D" uid="uid://d0ao4t43hlvfn" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_003.png" id="5_4ni07"]
+[ext_resource type="Texture2D" uid="uid://lld8auf4kbna" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_003.png" id="5_dqoq3"]
+[ext_resource type="Texture2D" uid="uid://bkg2v1kphyk8h" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_003.png" id="5_qsb7e"]
+[ext_resource type="Texture2D" uid="uid://dslf8hyigmr0b" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Falling Down/0_Skeleton_Crusader_Falling Down_003.png" id="5_sc3ue"]
+[ext_resource type="Texture2D" uid="uid://dh24cfogrtwqr" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_004.png" id="6_l71n6"]
+[ext_resource type="Texture2D" uid="uid://cuqu1l0a7f8yj" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Falling Down/0_Skeleton_Crusader_Falling Down_004.png" id="6_lxlsd"]
+[ext_resource type="Texture2D" uid="uid://77i7ktildlm1" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_004.png" id="6_qjsmb"]
+[ext_resource type="Texture2D" uid="uid://hpybgoo7bjs1" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_004.png" id="6_y8tjj"]
+[ext_resource type="Texture2D" uid="uid://crxoxq0u825ex" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_005.png" id="7_6ptwb"]
+[ext_resource type="Texture2D" uid="uid://cdaxffvh12sp8" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Falling Down/0_Skeleton_Crusader_Falling Down_005.png" id="7_ha2mi"]
+[ext_resource type="Texture2D" uid="uid://cr6mbtv1hi3oy" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_005.png" id="7_ke2ow"]
+[ext_resource type="Texture2D" uid="uid://bronl71i3c4ek" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_005.png" id="7_mwp2n"]
+[ext_resource type="Texture2D" uid="uid://copdggasi6b5v" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_006.png" id="8_0yhus"]
+[ext_resource type="Texture2D" uid="uid://bffvprfk4tiud" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_006.png" id="8_8pj6w"]
+[ext_resource type="Texture2D" uid="uid://drfpmgxbxk00b" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_006.png" id="8_ujl30"]
+[ext_resource type="Texture2D" uid="uid://ppof7efic7sj" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_007.png" id="9_08upi"]
+[ext_resource type="Texture2D" uid="uid://dfi3mdb6i56w6" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_007.png" id="9_31cv2"]
+[ext_resource type="Texture2D" uid="uid://bko0lmogwfkb4" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_007.png" id="9_jlll7"]
+[ext_resource type="Texture2D" uid="uid://c6d0exmq8iujw" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_008.png" id="10_4tsya"]
+[ext_resource type="Texture2D" uid="uid://qc1rik0rl7cx" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_008.png" id="10_pf23h"]
+[ext_resource type="Texture2D" uid="uid://r7mp02r6kpyg" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_008.png" id="10_qk6i7"]
+[ext_resource type="Texture2D" uid="uid://di5qfjmu8kwaf" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_009.png" id="11_6c3st"]
+[ext_resource type="Texture2D" uid="uid://bq45mighewto2" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_009.png" id="11_68qdx"]
+[ext_resource type="Texture2D" uid="uid://s3ekiirawcot" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_009.png" id="11_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://cqcd70s5khp52" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_010.png" id="12_1da1t"]
+[ext_resource type="Texture2D" uid="uid://b7mkjjtl1uxbf" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_010.png" id="12_ccnn6"]
+[ext_resource type="Texture2D" uid="uid://1j2mcwgfbxyo" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_010.png" id="12_wqfne"]
+[ext_resource type="Texture2D" uid="uid://b7cgodj64govq" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_011.png" id="13_mcvyg"]
+[ext_resource type="Texture2D" uid="uid://dydx8x1uipjes" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_011.png" id="13_p21yu"]
+[ext_resource type="Texture2D" uid="uid://dxielvjpfbcej" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_011.png" id="13_wnwbv"]
+[ext_resource type="Texture2D" uid="uid://hawby74snfkh" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_012.png" id="14_ealyq"]
+[ext_resource type="Texture2D" uid="uid://faxbrqck1yy6" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_012.png" id="14_gl8cc"]
+[ext_resource type="Texture2D" uid="uid://f8cifiq70p6j" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_012.png" id="14_irpag"]
+[ext_resource type="Texture2D" uid="uid://cjalprsw5ap3d" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_013.png" id="15_487ah"]
+[ext_resource type="Texture2D" uid="uid://bh4v6whk2nn3f" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_013.png" id="15_bpsgo"]
+[ext_resource type="Texture2D" uid="uid://b567tfjsh3e0n" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_013.png" id="15_qms75"]
+[ext_resource type="Texture2D" uid="uid://1wospbcxil52" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_014.png" id="16_1lovq"]
+[ext_resource type="Texture2D" uid="uid://b4v8d18h5yube" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Dying/0_Skeleton_Crusader_Dying_014.png" id="16_jx8is"]
+[ext_resource type="Texture2D" uid="uid://dgspb454j5u3n" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_014.png" id="16_md1ol"]
+[ext_resource type="Texture2D" uid="uid://bqiymr2vgyuje" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_015.png" id="17_0usgs"]
+[ext_resource type="Texture2D" uid="uid://xl35px1vhdf8" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_015.png" id="17_bj30b"]
+[ext_resource type="Texture2D" uid="uid://df6xuxa36lyvj" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_016.png" id="18_c7iw1"]
+[ext_resource type="Texture2D" uid="uid://b6upodn2784v" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_016.png" id="18_jc3p3"]
+[ext_resource type="Texture2D" uid="uid://cqmn61uqe7nlx" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_017.png" id="19_fccsy"]
+[ext_resource type="Texture2D" uid="uid://c7ls65afdstuu" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Idle Blinking/0_Skeleton_Crusader_Idle Blinking_017.png" id="19_hax0n"]
+[ext_resource type="Texture2D" uid="uid://bcm1vydg763yk" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_018.png" id="20_e4c5e"]
+[ext_resource type="Texture2D" uid="uid://o668b5caloj6" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_019.png" id="21_72noi"]
+[ext_resource type="Texture2D" uid="uid://ct6glemct7vff" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_020.png" id="22_0j382"]
+[ext_resource type="Texture2D" uid="uid://dckirdeubhdoo" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_021.png" id="23_b3jfe"]
+[ext_resource type="Texture2D" uid="uid://c7keob7ai6p4s" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_022.png" id="24_gvigm"]
+[ext_resource type="Texture2D" uid="uid://ccol88ushix36" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_023.png" id="25_5ej1x"]
+[ext_resource type="Texture2D" uid="uid://cqnr3lbdiv7bc" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Start/0_Skeleton_Crusader_Jump Start_000.png" id="26_apa73"]
+[ext_resource type="Texture2D" uid="uid://c7i0kbrjbheei" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_024.png" id="26_tlfvf"]
+[ext_resource type="Texture2D" uid="uid://k4alckou4yhg" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Start/0_Skeleton_Crusader_Jump Start_001.png" id="27_74r1k"]
+[ext_resource type="Texture2D" uid="uid://cdmx3pjwmufnp" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_025.png" id="27_i18u8"]
+[ext_resource type="Texture2D" uid="uid://cwwx3ms7h43gk" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Start/0_Skeleton_Crusader_Jump Start_002.png" id="28_8svfe"]
+[ext_resource type="Texture2D" uid="uid://hy2lfnom3ep4" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_026.png" id="28_46bxm"]
+[ext_resource type="Texture2D" uid="uid://bqkkk1ly83l6l" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Start/0_Skeleton_Crusader_Jump Start_003.png" id="29_2a3c5"]
+[ext_resource type="Texture2D" uid="uid://y3526xvi2sdr" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_027.png" id="29_llmf1"]
+[ext_resource type="Texture2D" uid="uid://baobxlesh07ny" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Start/0_Skeleton_Crusader_Jump Start_004.png" id="30_42b1b"]
+[ext_resource type="Texture2D" uid="uid://btcmajov0awd1" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_028.png" id="30_qywrh"]
+[ext_resource type="Texture2D" uid="uid://lwqjoekbkyww" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Start/0_Skeleton_Crusader_Jump Start_005.png" id="31_h7ic4"]
+[ext_resource type="Texture2D" uid="uid://1clykffwil7x" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_029.png" id="31_jopkk"]
+[ext_resource type="Texture2D" uid="uid://dk2leig2t8tif" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/skelebob nothing/crawling/crawling_030.png" id="32_5l1xu"]
+[ext_resource type="Texture2D" uid="uid://dq21vmtmiwcex" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Loop/0_Skeleton_Crusader_Jump Loop_000.png" id="32_au7lq"]
+[ext_resource type="Texture2D" uid="uid://dw3m6qhys7l3e" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Loop/0_Skeleton_Crusader_Jump Loop_001.png" id="33_nubpm"]
+[ext_resource type="Texture2D" uid="uid://bi6if6oewbcvy" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Loop/0_Skeleton_Crusader_Jump Loop_002.png" id="34_ua5cf"]
+[ext_resource type="Texture2D" uid="uid://kfht2m3n7r1o" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Loop/0_Skeleton_Crusader_Jump Loop_003.png" id="35_51ujp"]
+[ext_resource type="Texture2D" uid="uid://centw48vxv7od" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Loop/0_Skeleton_Crusader_Jump Loop_004.png" id="36_tk41t"]
+[ext_resource type="Texture2D" uid="uid://bon6i56q7082d" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Jump Loop/0_Skeleton_Crusader_Jump Loop_005.png" id="37_fuw3a"]
+[ext_resource type="Texture2D" uid="uid://fw5t7ld7f21b" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_000.png" id="38_8txt3"]
+[ext_resource type="Texture2D" uid="uid://dvy8lej0r5vl6" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_001.png" id="39_2w11d"]
+[ext_resource type="Texture2D" uid="uid://dydjln0m0m4jq" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_002.png" id="40_770dr"]
+[ext_resource type="Texture2D" uid="uid://b7ylfl43j2hsu" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_003.png" id="41_8f1cb"]
+[ext_resource type="Texture2D" uid="uid://btskqrpqi1twm" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_004.png" id="42_vdulj"]
+[ext_resource type="Texture2D" uid="uid://jmcrprgtxui0" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_005.png" id="43_vau08"]
+[ext_resource type="Texture2D" uid="uid://dqdian5hwq40k" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_006.png" id="44_qsb7e"]
+[ext_resource type="Texture2D" uid="uid://cjka1423e6f2l" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_007.png" id="45_qjsmb"]
+[ext_resource type="Texture2D" uid="uid://cyd54flsl4n6d" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_008.png" id="46_mwp2n"]
+[ext_resource type="Texture2D" uid="uid://cerdw0b1acdqo" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_009.png" id="47_0yhus"]
+[ext_resource type="Texture2D" uid="uid://ce67ra1qqapai" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_010.png" id="48_jlll7"]
+[ext_resource type="Texture2D" uid="uid://bykjhyybtlph2" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Running/0_Skeleton_Crusader_Running_011.png" id="49_qk6i7"]
+[ext_resource type="Texture2D" uid="uid://kvemlvtpxn4p" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Sliding/0_Skeleton_Crusader_Sliding_000.png" id="65_vx63k"]
+[ext_resource type="Texture2D" uid="uid://bcoio0nx6y0te" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Sliding/0_Skeleton_Crusader_Sliding_001.png" id="66_lw0jh"]
+[ext_resource type="Texture2D" uid="uid://brrv0i5v2j3c7" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Sliding/0_Skeleton_Crusader_Sliding_002.png" id="67_ry8ed"]
+[ext_resource type="Texture2D" uid="uid://h7ega0mqo1v2" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Sliding/0_Skeleton_Crusader_Sliding_003.png" id="68_au8ao"]
+[ext_resource type="Texture2D" uid="uid://b47y7nqnn8skl" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Sliding/0_Skeleton_Crusader_Sliding_004.png" id="69_w5j5w"]
+[ext_resource type="Texture2D" uid="uid://mx1daljiv8my" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Sliding/0_Skeleton_Crusader_Sliding_005.png" id="70_cbf1i"]
+[ext_resource type="Texture2D" uid="uid://5nidmyebnt1m" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_000.png" id="71_gvmy4"]
+[ext_resource type="Texture2D" uid="uid://nf02qruw5phx" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_001.png" id="72_fcu33"]
+[ext_resource type="Texture2D" uid="uid://dyido2ggigt3g" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_002.png" id="73_qmsq4"]
+[ext_resource type="Texture2D" uid="uid://oqpteglpr2yy" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_003.png" id="74_5vs2b"]
+[ext_resource type="Texture2D" uid="uid://cfp53pauvgeqo" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_004.png" id="75_a7i4v"]
+[ext_resource type="Texture2D" uid="uid://dkuydjluuheyv" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_005.png" id="76_b5l0c"]
+[ext_resource type="Texture2D" uid="uid://cmuls0nvve86l" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_006.png" id="77_2a33p"]
+[ext_resource type="Texture2D" uid="uid://osinhlr6nfpy" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_007.png" id="78_reqs7"]
+[ext_resource type="Texture2D" uid="uid://mspe4rd7wm4y" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_008.png" id="79_2yjfb"]
+[ext_resource type="Texture2D" uid="uid://cyu6o4s75ahua" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_009.png" id="80_dnnjp"]
+[ext_resource type="Texture2D" uid="uid://f8xx3ymxdwww" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_010.png" id="81_wqna8"]
+[ext_resource type="Texture2D" uid="uid://07ft32t3v2rn" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_011.png" id="82_l7gmo"]
+[ext_resource type="Texture2D" uid="uid://c7sknvl8rlyor" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_012.png" id="83_kft7l"]
+[ext_resource type="Texture2D" uid="uid://bby5rn7u3s2nb" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_013.png" id="84_2s4os"]
+[ext_resource type="Texture2D" uid="uid://cphu270pod7uf" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_014.png" id="85_2em0j"]
+[ext_resource type="Texture2D" uid="uid://o4nq082naeig" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_015.png" id="86_qe2k6"]
+[ext_resource type="Texture2D" uid="uid://bdix6yhn0hpwu" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_016.png" id="87_edwuo"]
+[ext_resource type="Texture2D" uid="uid://by5gll8ytj8em" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_017.png" id="88_5eiju"]
+[ext_resource type="Texture2D" uid="uid://cnfpflopfggii" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_018.png" id="89_uukdq"]
+[ext_resource type="Texture2D" uid="uid://d0u7nf8ibi7wk" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_019.png" id="90_3k3j0"]
+[ext_resource type="Texture2D" uid="uid://dxfgjs1fxlxq5" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_020.png" id="91_0bpox"]
+[ext_resource type="Texture2D" uid="uid://dobkf72t6ae5o" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_021.png" id="92_5c21n"]
+[ext_resource type="Texture2D" uid="uid://dchceuwu4yp7k" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_022.png" id="93_e8m1u"]
+[ext_resource type="Texture2D" uid="uid://b86fflx0y43s7" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/Skelebob Everything/Walking/0_Skeleton_Crusader_Walking_023.png" id="94_77pet"]
+[ext_resource type="Texture2D" uid="uid://b68tu7rfaxoro" path="res://assets/sprites/Skelebob/Skeleton_Crusader_2/PNG/shieldBlock/blockingAtlas.png" id="95_block"]
+[ext_resource type="AudioStream" uid="uid://djyjise4qu42w" path="res://assets/sounds/jump.wav" id="128_c2nty"]
+[ext_resource type="AudioStream" uid="uid://b7d75fn1krq5y" path="res://assets/sounds/grassFootstep.ogg" id="130_grassStep"]
+[ext_resource type="AudioStream" uid="uid://2pw6pmvnpyh5" path="res://assets/sounds/explosion.wav" id="130_ha45u"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block0"]
+atlas = ExtResource("95_block")
+region = Rect2(0, 0, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block1"]
+atlas = ExtResource("95_block")
+region = Rect2(410, 0, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block2"]
+atlas = ExtResource("95_block")
+region = Rect2(820, 0, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block3"]
+atlas = ExtResource("95_block")
+region = Rect2(1230, 0, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block4"]
+atlas = ExtResource("95_block")
+region = Rect2(0, 545, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block5"]
+atlas = ExtResource("95_block")
+region = Rect2(410, 545, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block6"]
+atlas = ExtResource("95_block")
+region = Rect2(820, 545, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block7"]
+atlas = ExtResource("95_block")
+region = Rect2(1230, 545, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block8"]
+atlas = ExtResource("95_block")
+region = Rect2(0, 1090, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block9"]
+atlas = ExtResource("95_block")
+region = Rect2(410, 1090, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block10"]
+atlas = ExtResource("95_block")
+region = Rect2(820, 1090, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block11"]
+atlas = ExtResource("95_block")
+region = Rect2(1230, 1090, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block12"]
+atlas = ExtResource("95_block")
+region = Rect2(0, 1635, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block13"]
+atlas = ExtResource("95_block")
+region = Rect2(410, 1635, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block14"]
+atlas = ExtResource("95_block")
+region = Rect2(820, 1635, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_block15"]
+atlas = ExtResource("95_block")
+region = Rect2(1230, 1635, 410, 545)
+margin = Rect2(250, 200, 490, 355)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_81gkq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_kg5hq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_kp0if")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2xkbm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_dqoq3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_y8tjj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6ptwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8pj6w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_08upi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4tsya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_68qdx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ccnn6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_mcvyg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ealyq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_qms75")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_1lovq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0usgs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_c7iw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_fccsy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_e4c5e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_72noi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_0j382")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_b3jfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_gvigm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_5ej1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_tlfvf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_i18u8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_46bxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_llmf1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_qywrh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_jopkk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_5l1xu")
+}],
+"loop": 1,
+"name": &"crawl",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8f1cb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_vdulj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_vau08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_qsb7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_qjsmb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_mwp2n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0yhus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jlll7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_qk6i7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_6c3st")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_1da1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_p21yu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_irpag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_bpsgo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_jx8is")
+}],
+"loop": 1,
+"name": &"dead",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_u2ulf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6e8lb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2gdjj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_sc3ue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lxlsd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ha2mi")
+}],
+"loop": 1,
+"name": &"falling",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_60mlk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_i4ail")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_a38lo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4ni07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_l71n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ke2ow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_pf23h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_dt7fs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_wqfne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_wnwbv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gl8cc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_487ah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_md1ol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_bj30b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_jc3p3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_hax0n")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_apa73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_74r1k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_8svfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_2a3c5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_42b1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_h7ic4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_au7lq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_nubpm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_ua5cf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_51ujp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_tk41t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_fuw3a")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_8txt3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_2w11d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_770dr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_8f1cb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_vdulj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_vau08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_qsb7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_qjsmb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_mwp2n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_0yhus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_jlll7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_qk6i7")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block9")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block10")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block13")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_block14")
+}, {
+"duration": 15.0,
+"texture": SubResource("AtlasTexture_block15")
+}],
+"loop": 0,
+"name": &"shieldBlock",
+"speed": 50.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("65_vx63k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_lw0jh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_ry8ed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_au8ao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_w5j5w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_cbf1i")
+}],
+"loop": 1,
+"name": &"slide",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("71_gvmy4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_fcu33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_qmsq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_5vs2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_a7i4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_b5l0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_2a33p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_reqs7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_2yjfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_dnnjp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_wqna8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_l7gmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_kft7l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_2s4os")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_2em0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_qe2k6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_edwuo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_5eiju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_uukdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_3k3j0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_0bpox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_5c21n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_e8m1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_77pet")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 15.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ku4yp"]
+radius = 8.0
+height = 42.426414
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8f1cb"]
+radius = 6.3301277
+height = 39.444862
+
+[node name="player" type="CharacterBody2D" unique_id=793338622 groups=["players"]]
+z_index = 5
+collision_layer = 2
+script = ExtResource("1_ofpvf")
+
+[node name="animatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2030596337]
+position = Vector2(-9.536743e-07, -30)
+scale = Vector2(0.099722214, 0.099722214)
+sprite_frames = SubResource("SpriteFrames_81gkq")
+animation = &"shieldBlock"
+autoplay = "idle"
+frame = 15
+frame_progress = 1.0
+
+[node name="mainHitbox" type="CollisionShape2D" parent="." unique_id=188275575]
+position = Vector2(0, -23)
+shape = SubResource("CapsuleShape2D_ku4yp")
+
+[node name="slidingHitbox" type="CollisionShape2D" parent="." unique_id=1334681573]
+position = Vector2(-12, -14)
+rotation = -1.0471976
+shape = SubResource("CapsuleShape2D_8f1cb")
+disabled = true
+
+[node name="crawlingHitbox" type="CollisionShape2D" parent="." unique_id=496156756]
+position = Vector2(6.0000005, -16)
+rotation = 1.0471976
+shape = SubResource("CapsuleShape2D_8f1cb")
+disabled = true
+
+[node name="shieldBlockSound" type="AudioStreamPlayer2D" parent="." unique_id=1417075344]
+stream = ExtResource("1_blockSound")
+volume_db = 5.237
+bus = &"SFX"
+
+[node name="jump" type="AudioStreamPlayer2D" parent="." unique_id=823251862]
+stream = ExtResource("128_c2nty")
+bus = &"SFX"
+
+[node name="grassFootstepSound" type="AudioStreamPlayer2D" parent="." unique_id=141028020]
+stream = ExtResource("130_grassStep")
+max_polyphony = 2
+bus = &"SFX"
+
+[node name="deathSound" type="AudioStreamPlayer2D" parent="." unique_id=1941436015]
+stream = ExtResource("130_ha45u")
+max_polyphony = 2
+bus = &"SFX"
